@@ -1,0 +1,6 @@
+services:
+  simplelogin:
+    image: simplelogin/app:4.6.5-beta
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
